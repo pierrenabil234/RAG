@@ -2,7 +2,7 @@
 
 A single-file, fully local app for chatting with your own documents. It uses retrieval-augmented generation (RAG) with a local Phi-3 model running through llama.cpp, a FAISS vector index, and a Gradio web interface.
 
-#Features
+# Features
 - Conversational RAG: follow-up questions are rewritten into standalone questions so retrieval still works ("what are the variations?" becomes a full question).
 - Sliding-window memory: the last few exchanges are kept as context.
 - Live document upload: add .md, .txt and .pdf files from the Documents tab; they are chunked, embedded and indexed immediately.
